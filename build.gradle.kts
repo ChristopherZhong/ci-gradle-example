@@ -18,5 +18,5 @@ tasks.test {
 }
 tasks.wrapper {
     distributionType = Wrapper.DistributionType.ALL
-    gradleVersion = "9.9.3"
+    gradleVersion = "9.9.4"
 }
